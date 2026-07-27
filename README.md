@@ -60,8 +60,8 @@
 ### 🤝 Connect with Me
 
 <p align="center">
-  <a href="zzera1153@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/zerashahadiya/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="vedhanth.m2024cse@sece.ac.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="[https://www.linkedin.com/in/zerashahadiya](https://www.linkedin.com/in/vedhanth-m-900376341?utm_source=share_via&utm_content=profile&utm_medium=member_ios)" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ---
